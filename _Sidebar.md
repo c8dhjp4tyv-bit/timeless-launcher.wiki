@@ -8,7 +8,7 @@
 - [Proxy](Proxy-settings)
 - [Services](APIs)
 - [External tools](Tools)
-- [Accounts](getting-started/adding-an-account)
+- [Accounts](Accounts)
 
 **Instances**
 - [Version](Instance-Version)
